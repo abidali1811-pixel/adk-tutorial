@@ -1,0 +1,6 @@
+.env
+1.env
+.adk/
+__pycache__/
+*.pyc
+.venv/

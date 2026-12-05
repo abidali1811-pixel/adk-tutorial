@@ -1,0 +1,5 @@
+# Install (in this folder):  uv venv --python 3.12   then   uv pip install -r requirements.txt
+google-adk[mcp]==2.15.1     # the ADK version tested for this class; mcp = MCP tools (McpToolset)
+litellm>=1.84,<1.106.3      # other providers' models: the LiteLLM range ADK 2.15.1 supports (never a bare litellm install)
+python-dotenv               # try_agent.py reads .env
+tzdata; sys_platform == "win32"   # time zones for multi_tool_agent on Windows

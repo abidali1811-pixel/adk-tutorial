@@ -1,0 +1,6 @@
+Booking reference: DEMO-4821 (sample data for the MCP demo)
+Traveller: Demo Student
+Flight: BLR -> DPS, 12 Jan, 23:40, arrives 13 Jan 07:15 (one stop, Singapore)
+Hotel: Ubud Garden Stay, 13-17 Jan, 4 nights, breakfast included
+Check-in: 14:00, check-out: 11:00
+Notes: Visa on arrival for Indian passport holders; carry the return ticket printout.
